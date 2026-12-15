@@ -1,0 +1,21 @@
+To get the payload URL (Step 7)
+
+On CMD →
+
+* `cd %USERPROFILE%\Downloads`
+
+* `dir cloudflared*`
+
+* `cloudflared-windows-amd64.exe tunnel --url http://localhost:8080`
+
+In Google →
+
+* Cloudflare (Search)
+
+* Go to Cloudflare (Download)
+
+* Download (Windows)
+
+* Download (64-bit) (Executable)
+
+*copy url in command and paste it for the payload url
